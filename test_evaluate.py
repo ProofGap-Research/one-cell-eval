@@ -1,5 +1,6 @@
 import json
 import os
+import signal
 from pathlib import Path
 import subprocess
 import sys
@@ -153,6 +154,22 @@ class Evaluation(unittest.TestCase):
                 raise KeyboardInterrupt()
 
             with patch.object(Path, "rename", new=interrupt_after_rename), self.assertRaises(KeyboardInterrupt):
+                ev.write_pair(out, review, mapping)
+            self.assertFalse(out.exists())
+            mkdir, opener = Path.mkdir, Path.open
+
+            def ctrl_c_at_creation(directory, *args, **kw):
+                mkdir(directory, *args, **kw)
+                signal.getsignal(signal.SIGINT)(signal.SIGINT, None)
+
+            def interrupt_open(path, *args, **kw):
+                opener(path, *args, **kw).close()
+                raise KeyboardInterrupt()
+
+            with patch.object(Path, "mkdir", new=ctrl_c_at_creation), self.assertRaises(KeyboardInterrupt):
+                ev.write_pair(out, review, mapping)
+            self.assertFalse(out.exists())
+            with patch.object(Path, "open", new=interrupt_open), self.assertRaises(KeyboardInterrupt):
                 ev.write_pair(out, review, mapping)
             self.assertFalse(out.exists())
             ev.write_pair(out, review, mapping)

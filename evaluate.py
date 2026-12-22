@@ -7,7 +7,9 @@ import os
 from pathlib import Path
 import re
 import secrets
+import signal
 import sys
+from threading import current_thread, main_thread
 from unicodedata import category
 
 BASE = Path(__file__).resolve().parent / "data"
@@ -176,17 +178,37 @@ def supports_private_directory(platform, implementation, version):
         version[:2] >= (3, 13) or version[2] >= first_patch.get(version[:2], 10**6))
 
 
+def claim_directory(path, rollback):
+    """Register cleanup before honoring a console interrupt during mkdir."""
+    previous = signal.getsignal(signal.SIGINT)
+    delay = current_thread() is main_thread() and previous is signal.default_int_handler
+    interrupted = []
+
+    def defer(signum, frame):
+        interrupted.append(signum)
+
+    if delay:
+        signal.signal(signal.SIGINT, defer)
+    try:
+        path.mkdir(mode=0o700, exist_ok=False)
+        rollback.callback(path.rmdir)
+    finally:
+        if delay:
+            signal.signal(signal.SIGINT, previous)
+    if interrupted:
+        raise KeyboardInterrupt()
+
+
 def write_pair(destination, review, mapping):
     """Publish review.json last. Only undo files created by this invocation."""
     if not supports_private_directory(os.name, sys.implementation.name, sys.version_info):
         raise ValueError("On Windows use patched CPython 3.10.15+, 3.11.10+, 3.12.4+ or 3.13+ for blind")
     with ExitStack() as rollback:
-        destination.mkdir(mode=0o700, exist_ok=False)
-        rollback.callback(destination.rmdir)
+        claim_directory(destination, rollback)
         pending = destination / ".review-pending"
         for path, value in ((destination / "private-key.json", mapping), (pending, review)):
+            rollback.callback(path.unlink, missing_ok=True)
             with path.open("x", encoding="utf-8", newline="\n") as stream:
-                rollback.callback(path.unlink, missing_ok=True)
                 json.dump(value, stream, ensure_ascii=False, indent=2)
                 stream.write("\n")
         final = destination / "review.json"
