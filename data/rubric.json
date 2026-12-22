@@ -1,0 +1,163 @@
+{
+  "OC01": {
+    "measure": {
+      "A": {
+        "score": 1,
+        "reason": "A repeat checks reproducibility but cannot localize the signal.",
+        "why": "可以检查重复性，难以定位信号来源。"
+      },
+      "B": {
+        "score": 2,
+        "reason": "Match preparation and charge state. Sample multiple regions and check for sectioning cracks.",
+        "why": "匹配制样过程和荷电状态，比较多个区域并排查切片开裂。"
+      },
+      "C": {
+        "score": 0,
+        "reason": "Requires new cells and changes two variables.",
+        "why": "超出了样品限制，同时改变两个变量。"
+      }
+    },
+    "claim": "Z",
+    "comment": "A drop of 528 Ω is 16.1% of the pre-press value. Imaging can test a surface hypothesis without assigning that percentage to a mechanism. Similar gap fractions across matched regions would weaken it.",
+    "remark": "电阻降低 528 Ω，约为复压前数值的 16.1%。成像能检验表面接触假设，无法把降幅分摊给某一机理。若匹配区域的间隙比例接近，该假设会减弱。",
+    "sources": [
+      "S01-R50",
+      "S01-R51",
+      "S01-A50"
+    ]
+  },
+  "OC02": {
+    "measure": {
+      "A": {
+        "score": 2,
+        "reason": "Element-specific spectra probe local state. Control beam damage and include reference compounds.",
+        "why": "元素特异的谱图可以检查局部状态。需控制束流损伤并设置参比化合物。"
+      },
+      "B": {
+        "score": 0,
+        "reason": "Bulk mass cannot identify a cobalt valence change.",
+        "why": "称量整体质量无法判断钴价态。"
+      },
+      "C": {
+        "score": 1,
+        "reason": "It tests a possible kinetic consequence without identifying the cobalt state.",
+        "why": "可观察动力学后果，不能识别钴的化学态。"
+      }
+    },
+    "claim": "Y",
+    "comment": "A null spectral difference would weaken the cobalt-specific hypothesis within the detection limit. See Stavola et al., Fig. 6b–c for Co K-edge μXANES. The two area records provide context only.",
+    "remark": "在检出限内谱图无明显差异，会削弱钴化学态变化的解释。钴 K 边微区吸收谱见 Stavola 等图 6b–c。两项面积记录仅供了解背景。",
+    "sources": [
+      "S03-ACT",
+      "S03-REF"
+    ]
+  },
+  "OC03": {
+    "measure": {
+      "A": {
+        "score": 0,
+        "reason": "The stated sample budget is zero.",
+        "why": "没有新样品。"
+      },
+      "B": {
+        "score": 1,
+        "reason": "Endpoint voltage describes the final state and discards its history.",
+        "why": "末端电压能描述最终状态，无法还原此前的历史。"
+      },
+      "C": {
+        "score": 2,
+        "reason": "Hold transferred capacity comparable. Preserve order, polarity and censoring in each pressure group.",
+        "why": "尽量匹配转移容量，保留顺序、电流方向与截尾情况。"
+      }
+    },
+    "claim": "X",
+    "comment": "Similar failure rates across matched stripping histories with different exposures would weaken this hypothesis. Plating on one side coincides with stripping on the other. The comparison tests association only. Terminal voltage cannot locate the failing electrode.",
+    "remark": "若匹配其余条件后，不同剥离经历对应的失效率仍接近，假设就会减弱。对称电池一侧沉积时另一侧在剥离，只能检验关联，无法仅凭端电压定位失效电极。",
+    "sources": [
+      "S02-S3",
+      "S02-S7",
+      "S02-P3",
+      "S02-P7"
+    ]
+  },
+  "OC04": {
+    "measure": {
+      "A": {
+        "score": 1,
+        "reason": "This checks normalization but collapses both branches.",
+        "why": "可检查归一化，但未区分充放电分支。"
+      },
+      "B": {
+        "score": 2,
+        "reason": "Compare consistent voltage windows and account for activation and constant-voltage segments.",
+        "why": "统一电压窗口，核实活化圈和恒压段。"
+      },
+      "C": {
+        "score": 0,
+        "reason": "The only available material is archived curves.",
+        "why": "可用材料只有存档曲线。"
+      }
+    },
+    "claim": "Y",
+    "comment": "A shared branch pattern would undercut a branch-switch explanation. Additional evidence is needed to assign physical or chemical causes.",
+    "remark": "若分支变化模式接近，则不支持损失转移到另一分支的解释。判断物理或化学原因还需其他证据。",
+    "sources": [
+      "S04-Q0",
+      "S04-Q1",
+      "S04-B100",
+      "S04-C100"
+    ]
+  },
+  "OC05": {
+    "measure": {
+      "A": {
+        "score": 2,
+        "reason": "Include electrolyte and additive backgrounds. Check reference overlap before assigning two species.",
+        "why": "纳入电解质与添加剂背景，先检查参比谱重叠，再讨论两种物种。"
+      },
+      "B": {
+        "score": 1,
+        "reason": "Charge balance constrains conversion but several species can produce similar capacity.",
+        "why": "电量平衡能约束转化程度，但多种组成可产生相近容量。"
+      },
+      "C": {
+        "score": 0,
+        "reason": "A single capacity point supplies no species-specific training target.",
+        "why": "单个容量点没有物种特异的训练目标。"
+      }
+    },
+    "claim": "Z",
+    "comment": "An adequate one-species fit would weaken the mixed assignment. Spectral overlap can leave it unresolved. See the XANES and ToF-SIMS discussion in Kim et al. The capacity record gives context only.",
+    "remark": "若单一物种能在参比约束下解释谱图，混合物种假设的必要性会降低。谱峰重叠仍可能造成歧义。详见 Kim 等对 XANES 和 ToF-SIMS 的讨论。容量记录仅供了解背景。",
+    "sources": [
+      "S05-Q"
+    ]
+  },
+  "OC06": {
+    "measure": {
+      "A": {
+        "score": 0,
+        "reason": "The numerator and the full mass denominator are missing from that argument.",
+        "why": "该推断缺少能量分子和完整质量分母。"
+      },
+      "B": {
+        "score": 1,
+        "reason": "Useful for checking cathode capacity, insufficient for cell mass.",
+        "why": "有助于复核正极容量，未覆盖电芯质量。"
+      },
+      "C": {
+        "score": 2,
+        "reason": "Match the area and voltage basis. Include packaging, electrolyte, collectors and excess anode in the mass budget.",
+        "why": "统一面积和电压口径。质量预算包括封装、电解质、集流体和过量负极。"
+      }
+    },
+    "claim": "X",
+    "comment": "If plausible inactive mass takes the estimate below the target, report the sensitivity. Even a robust calculation cannot substitute for a pouch measurement.",
+    "remark": "若合理的非活性质量使推算跌破目标，应报告敏感性。推算即使稳健，也不能替代软包测量。",
+    "sources": [
+      "S07-AC",
+      "S07-SU",
+      "S07-PE"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{"id":"OC01","action":"B","claim":"Z","reason":"Contact is a geometric question. Compare the fraction of particle surface bordering gaps.","reversal":"Similar gap fractions in matched regions would reduce my confidence in widespread contact loss."}
+{"id":"OC02","action":"C","claim":"Y","reason":"Impedance offers a screen for changes in transport.","reversal":"No resistance change would weaken a transport effect without excluding a cobalt change."}
+{"id":"OC03","action":"C","claim":"X","reason":"Cycle order preserves the preceding stripping conditions.","reversal":"Comparable failures after very different matched stripping histories would weaken the link."}
+{"id":"OC04","action":"B","claim":"Y","reason":"Separate branch traces may reveal a lost charging window.","reversal":"Coincident normalized charge and discharge endpoints would weaken the branch-specific hypothesis."}
+{"id":"OC05","action":"A","claim":"Z","reason":"Standards help to separate coexisting products.","reversal":"If a single phase fits all resolved features, I would revisit the assignment."}
+{"id":"OC06","action":"B","claim":"X","reason":"Sulfur loading provides a first check of the capacity basis.","reversal":"If the reconstructed loading fails the capacity balance, I would revisit the energy estimate."}

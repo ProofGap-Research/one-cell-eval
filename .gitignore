@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+review/
+private-key.json
+private*/
+review.json
+.review-pending
+*.jsonl
+!/examples/alpha.jsonl
+!/examples/beta.jsonl
+.env
+.env.*
+.venv/

@@ -1,0 +1,6 @@
+{"id":"OC01","action":"A","claim":"Z","reason":"A repeat spectrum can check stability.","reversal":"A drifting spectrum would change how I interpret the pressure response."}
+{"id":"OC02","action":"A","claim":"Y","reason":"The absorption edge directly probes cobalt.","reversal":"A matched null spectrum reduces support for a cobalt-specific change."}
+{"id":"OC03","action":"B","claim":"Y","reason":"Plating is where the failure appears.","reversal":"A pressure-independent plating threshold would challenge my working view."}
+{"id":"OC04","action":"A","claim":"Y","reason":"I want to check the starting capacities.","reversal":"If the baselines differ, I cannot convert the relative gap to an absolute one."}
+{"id":"OC05","action":"B","claim":"Z","reason":"A capacity balance suggests a conversion limit.","reversal":"If the balance is impossible, I would check the reference mass."}
+{"id":"OC06","action":"C","claim":"X","reason":"The energy integral and the whole stack mass are both necessary.","reversal":"If the claim survives realistic packaging mass, I would prioritize a prototype."}

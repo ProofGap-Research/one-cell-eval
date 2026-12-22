@@ -1,0 +1,248 @@
+[
+  {
+    "id": "OC01",
+    "title": "One aged cell remains",
+    "zh": "只剩一颗老化电芯",
+    "question": "A sulfide cell with an NMC cathode showed fitted mid-frequency resistances of 3,283 Ω at cycle 50 and 2,755 Ω at cycle 51 after re-pressing. You have one matched, unpressed aged cell and a pristine reference. Both EIS and 3D FIB-SEM are available for one study. Which test most directly checks for contact loss around cathode particles?",
+    "cn": "一颗硫化物全固态电芯采用三元正极，第 50 圈的拟合中频电阻为 3,283 Ω，复压后第 51 圈为 2,755 Ω。另有一颗同批未复压的老化电芯和一个新鲜对照。阻抗谱和三维 FIB-SEM 均可用，限做一项。怎样最直接检查正极颗粒周围的接触损失？",
+    "actions": [
+      {
+        "tag": "A",
+        "en": "Repeat whole-cell impedance at matched state of charge",
+        "cn": "同荷电状态下复测全电池阻抗"
+      },
+      {
+        "tag": "B",
+        "en": "Map void-adjacent particle surface by matched 3D FIB-SEM",
+        "cn": "用匹配的 FIB-SEM 三维重构比较颗粒与孔隙相邻的表面积"
+      },
+      {
+        "tag": "C",
+        "en": "Change both binder and coating in a new batch",
+        "cn": "新制一批，同时换粘结剂和包覆"
+      }
+    ],
+    "claims": [
+      {
+        "tag": "X",
+        "en": "Exactly 16.1% of degradation is mechanical.",
+        "cn": "机械因素恰好解释了 16.1% 的衰减。"
+      },
+      {
+        "tag": "Y",
+        "en": "The remaining resistance is entirely chemical.",
+        "cn": "剩余电阻全部来自化学副反应。"
+      },
+      {
+        "tag": "Z",
+        "en": "The pressure response is compatible with several interfaces changing.",
+        "cn": "多个界面的变化均可能影响复压响应。"
+      }
+    ]
+  },
+  {
+    "id": "OC02",
+    "title": "Before the first cycle",
+    "zh": "首次循环之前",
+    "question": "An uncoated oxide and a sulfide electrolyte have been held in contact at open circuit. You have uncycled contact specimens, pristine controls and access to EIS, a balance and Co K-edge μXANES. Which check most directly tests whether cobalt chemistry changed before current was applied?",
+    "cn": "未包覆氧化物与硫化物电解质开路接触。有未循环的接触样和新鲜参照，可用阻抗谱、天平及钴 K 边微区吸收谱。怎样最直接检验通电前钴的化学态是否改变？",
+    "actions": [
+      {
+        "tag": "A",
+        "en": "Compare spatially resolved Co-edge absorption at the interface with controls",
+        "cn": "比较界面与对照的钴吸收边空间分辨谱"
+      },
+      {
+        "tag": "B",
+        "en": "Compare the two specimens by weighing",
+        "cn": "比较两份样品的质量"
+      },
+      {
+        "tag": "C",
+        "en": "Fit an interfacial resistance to the uncycled stack",
+        "cn": "拟合未循环电堆的界面电阻"
+      }
+    ],
+    "claims": [
+      {
+        "tag": "X",
+        "en": "Open circuit excludes a reaction.",
+        "cn": "开路排除了反应。"
+      },
+      {
+        "tag": "Y",
+        "en": "Chemical change at rest remains possible.",
+        "cn": "静置时仍可能发生化学变化。"
+      },
+      {
+        "tag": "Z",
+        "en": "The fitted area equals the true contact area.",
+        "cn": "拟合面积就是实际接触面积。"
+      }
+    ]
+  },
+  {
+    "id": "OC03",
+    "title": "Which half-cycle?",
+    "zh": "问题出在哪个半周期",
+    "question": "Archived lithium symmetric-cell traces label stripping and plating at the same designated electrode. At each of two stack pressures, several cells completed the plating step and others failed during it. No new samples are available. Which analysis best tests an association with the previous stripping step?",
+    "cn": "一批锂对称电池的归档曲线按固定一侧电极标记剥离和沉积。两种堆压下均有多颗电芯完成沉积，也有电芯在此阶段失效。没有新样品。怎样检验失效与前一次剥离是否相关？",
+    "actions": [
+      {
+        "tag": "A",
+        "en": "Build a new batch at intermediate pressures",
+        "cn": "在中间压力下再制一批电芯"
+      },
+      {
+        "tag": "B",
+        "en": "Compare only the final cell voltages during plating",
+        "cn": "只比较沉积阶段的末端电池电压"
+      },
+      {
+        "tag": "C",
+        "en": "Pair each plating event with its preceding stripping trace and pressure",
+        "cn": "按压力分组，将每次沉积与紧邻的上一步剥离配对"
+      }
+    ],
+    "claims": [
+      {
+        "tag": "X",
+        "en": "Failure during plating may be associated with the preceding stripping step.",
+        "cn": "沉积阶段的失效可能与前一步剥离有关。"
+      },
+      {
+        "tag": "Y",
+        "en": "Pressure must move both thresholds equally.",
+        "cn": "堆压必然使两个临界值同幅变化。"
+      },
+      {
+        "tag": "Z",
+        "en": "The last current is a universal safety limit.",
+        "cn": "最后一次电流即可作为通用安全限值。"
+      }
+    ]
+  },
+  {
+    "id": "OC04",
+    "title": "Coating and the denominator",
+    "zh": "包覆与分母",
+    "question": "Two groups of solid-state cells retain 63% and 75% of different first-cycle capacities at cycle 100. You have only their raw charge and discharge traces. Which analysis best tests whether the loss occurs on the same branch?",
+    "cn": "两组固态电芯在第 100 圈分别保留各自首圈容量的 63% 和 75%。只有完整充放电曲线。哪种分析最适合检验两组损失是否出现在同一分支？",
+    "actions": [
+      {
+        "tag": "A",
+        "en": "Recompute endpoint retention relative to each baseline",
+        "cn": "用各组基线复算终点保持率"
+      },
+      {
+        "tag": "B",
+        "en": "Track matched charge and discharge endpoints separately across cycles",
+        "cn": "按循环对齐，分开跟踪充电和放电端点"
+      },
+      {
+        "tag": "C",
+        "en": "Request post-mortem tomography",
+        "cn": "安排拆解后的三维断层成像"
+      }
+    ],
+    "claims": [
+      {
+        "tag": "X",
+        "en": "The coating eliminates cracking.",
+        "cn": "包覆消除了开裂。"
+      },
+      {
+        "tag": "Y",
+        "en": "The 12-point gap alone does not localize the loss.",
+        "cn": "12 个百分点的差距不能独自定位损失。"
+      },
+      {
+        "tag": "Z",
+        "en": "Both cells lost the same absolute capacity.",
+        "cn": "两组电芯的绝对容量损失相同。"
+      }
+    ]
+  },
+  {
+    "id": "OC05",
+    "title": "A mixed sulfur endpoint",
+    "zh": "硫正极的混合终态",
+    "question": "A solid-state sulfur cathode changes capacity when its cutoff is moved. One discharged sample, standards, the discharge trace and access to sulfur K-edge XANES are available. Which measurement best tests for coexisting Li₂S₂ and Li₂S?",
+    "cn": "固态硫正极的截止条件变化后，容量随之改变。已有一个放电样、标准样和放电曲线，可用硫 K 边 XANES。哪项表征最能检验 Li₂S₂ 与 Li₂S 是否共存？",
+    "actions": [
+      {
+        "tag": "A",
+        "en": "Compare sulfur-edge X-ray absorption with matched reference spectra",
+        "cn": "用匹配标准样对照硫吸收边谱图"
+      },
+      {
+        "tag": "B",
+        "en": "Compare the sample’s integrated capacity with the two-electron limit",
+        "cn": "将积分容量与双电子理论极限比较"
+      },
+      {
+        "tag": "C",
+        "en": "Train a cycle-life predictor on a single endpoint",
+        "cn": "用单个终点训练寿命预测器"
+      }
+    ],
+    "claims": [
+      {
+        "tag": "X",
+        "en": "Capacity alone uniquely identifies Li₂S as the discharge product.",
+        "cn": "仅凭容量就能唯一确定放电产物是 Li₂S。"
+      },
+      {
+        "tag": "Y",
+        "en": "LiI caused all improvement.",
+        "cn": "全部改善均由 LiI 引起。"
+      },
+      {
+        "tag": "Z",
+        "en": "A mixture remains plausible and needs chemical evidence.",
+        "cn": "可能存在混合产物，需化学证据验证。"
+      }
+    ]
+  },
+  {
+    "id": "OC06",
+    "title": "From area to a pouch",
+    "zh": "从面容量到软包能量",
+    "question": "A high-loading cathode delivers near 15 mAh cm⁻². A slide projects over 500 Wh kg⁻¹ at pouch level. A stack mass ledger and full voltage curve are available, but no pouch has been built. What is the best single check of the projection?",
+    "cn": "某高载量正极的面容量接近 15 mAh cm⁻²，给出的软包比能量预测超过 500 Wh kg⁻¹。已有堆叠质量清单与完整电压曲线，没有制成软包。优先做哪一项核查？",
+    "actions": [
+      {
+        "tag": "A",
+        "en": "Certify the pouch value as measured from the reported area alone",
+        "cn": "直接将面积指标认定为软包实测值"
+      },
+      {
+        "tag": "B",
+        "en": "Check sulfur loading and sulfur utilization only",
+        "cn": "只检查硫载量和利用率"
+      },
+      {
+        "tag": "C",
+        "en": "Integrate discharge energy and vary full-cell mass assumptions",
+        "cn": "积分放电能量并改变全电芯质量假设"
+      }
+    ],
+    "claims": [
+      {
+        "tag": "X",
+        "en": "The result remains a projection until a device is tested.",
+        "cn": "实物测试前仍是预测。"
+      },
+      {
+        "tag": "Y",
+        "en": "Areal capacity determines the full cell’s specific energy.",
+        "cn": "面容量决定整只电芯比能量。"
+      },
+      {
+        "tag": "Z",
+        "en": "Leaving mass out of the calculation improves actual cell performance.",
+        "cn": "在计算中省略部分质量会改善电芯的实际性能。"
+      }
+    ]
+  }
+]
